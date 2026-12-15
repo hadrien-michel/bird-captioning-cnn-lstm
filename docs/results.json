@@ -1,0 +1,906 @@
+{
+  "cache_a": {
+    "reused": true,
+    "seconds": 1.3
+  },
+  "aux": {
+    "val": {
+      "loss": 3.7561737174987795,
+      "species_top1": 0.5759999752044678,
+      "attr_map": 0.3446744085095324
+    },
+    "best_epoch": 9,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 6.992319894209355,
+        "val_loss": 4.950314163208008,
+        "lr": 0.0001,
+        "seconds": 23.986456000013277,
+        "species_top1": 0.375,
+        "attr_map": 0.25336787259097515
+      },
+      {
+        "epoch": 2,
+        "train_loss": 4.239047398030591,
+        "val_loss": 4.203958793640137,
+        "lr": 0.0001,
+        "seconds": 26.81091840006411,
+        "species_top1": 0.4620000123977661,
+        "attr_map": 0.30182055766252086
+      },
+      {
+        "epoch": 3,
+        "train_loss": 3.3421414670917478,
+        "val_loss": 3.9113639755249023,
+        "lr": 0.0001,
+        "seconds": 27.030501200119033,
+        "species_top1": 0.5270000100135803,
+        "attr_map": 0.3220423271741134
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.8455266920050764,
+        "val_loss": 3.836187875747681,
+        "lr": 0.0001,
+        "seconds": 26.94585489993915,
+        "species_top1": 0.5450000166893005,
+        "attr_map": 0.3336914019212675
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.5236879137930606,
+        "val_loss": 3.8123946666717528,
+        "lr": 0.0001,
+        "seconds": 27.182838199893013,
+        "species_top1": 0.5299999713897705,
+        "attr_map": 0.33823738332254377
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.3030878173192595,
+        "val_loss": 3.7664756546020506,
+        "lr": 0.0001,
+        "seconds": 27.15574790001847,
+        "species_top1": 0.5540000200271606,
+        "attr_map": 0.340347690970413
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.161644998339591,
+        "val_loss": 3.8026732578277587,
+        "lr": 0.0001,
+        "seconds": 27.192036399850622,
+        "species_top1": 0.5730000138282776,
+        "attr_map": 0.34175105840916464
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.052297650216148,
+        "val_loss": 3.7587094898223876,
+        "lr": 0.0001,
+        "seconds": 26.962813999969512,
+        "species_top1": 0.5680000185966492,
+        "attr_map": 0.34381489674038074
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.9809868392058263,
+        "val_loss": 3.7561737174987795,
+        "lr": 0.0001,
+        "seconds": 27.35364509979263,
+        "species_top1": 0.5759999752044678,
+        "attr_map": 0.3446744085095324
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.9351393787871374,
+        "val_loss": 3.79420902633667,
+        "lr": 0.0001,
+        "seconds": 27.744237300008535,
+        "species_top1": 0.5740000009536743,
+        "attr_map": 0.3416173052357443
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.8795253916363455,
+        "val_loss": 3.816050142288208,
+        "lr": 5e-05,
+        "seconds": 28.343445600010455,
+        "species_top1": 0.578000009059906,
+        "attr_map": 0.34390425931620844
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.799207045356894,
+        "val_loss": 3.80122917175293,
+        "lr": 5e-05,
+        "seconds": 28.87489330000244,
+        "species_top1": 0.5789999961853027,
+        "attr_map": 0.34411550519155176
+      }
+    ],
+    "seconds": 329.5
+  },
+  "vectors": {
+    "probe_imagenet": {
+      "epoch": 9,
+      "loss": 4.1126604080200195,
+      "species_top1": 0.4950000047683716,
+      "attr_map": 0.3234361419838303
+    },
+    "finetuned": {
+      "loss": 3.7561737174987795,
+      "species_top1": 0.5759999752044678,
+      "attr_map": 0.3446744085095324
+    },
+    "seconds": 66.5
+  },
+  "probe": {
+    "val_top1_fullclf_human": 0.22750000655651093,
+    "val_top1_fold0_human": 0.19449999928474426,
+    "val_top1_fold1_human": 0.19789999723434448,
+    "seconds": 67.3
+  },
+  "selftest": {
+    "max_weight_diff": 0.0,
+    "seconds": 6.6
+  },
+  "run:A": {
+    "spec": {
+      "encoder": "imagenet",
+      "vector": "f",
+      "mode": "par"
+    },
+    "val": {
+      "bleu1": 0.8848325178772386,
+      "bleu2": 0.7544647402390655,
+      "bleu3": 0.6298177365328995,
+      "bleu4": 0.5169041127077756,
+      "cider": 0.4421907458035797,
+      "species_top1": 0.10100000351667404,
+      "species_top5": 0.27300000190734863,
+      "species_top1_fullclf": 0.10700000077486038,
+      "fact_precision": 0.5691619202603743,
+      "claims_per_caption": 2.458,
+      "fact_precision_shuffled": 0.2563059397884459,
+      "grounding_gap": 0.31285598047192836,
+      "fact_precision_class": 0.548006509357201,
+      "grounding_gap_class": 0.3417412530512612,
+      "distinct_captions": 281,
+      "distinct_words": 69,
+      "mean_length": 13.285,
+      "copied_from_train": 0.619,
+      "n_images": 1000,
+      "val_loss": 1.8264956889675825,
+      "val_loss_shuffled": 2.1868823163117783,
+      "shuffle_gap": 0.3603866273441958,
+      "best_epoch": 12,
+      "epochs_run": 12
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.659357663677702,
+        "val_loss": 2.1825852831723456,
+        "lr": 0.001,
+        "seconds": 121.74028079980053
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.1637723143328067,
+        "val_loss": 2.0137129571708003,
+        "lr": 0.001,
+        "seconds": 116.1968932999298
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.047268321146179,
+        "val_loss": 1.9515915541824718,
+        "lr": 0.001,
+        "seconds": 124.05910329986364
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.982432364282366,
+        "val_loss": 1.912779571886139,
+        "lr": 0.001,
+        "seconds": 127.56664739991538
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9311007926713595,
+        "val_loss": 1.8926942060086878,
+        "lr": 0.001,
+        "seconds": 126.62828320008703
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.895394238621792,
+        "val_loss": 1.8843066381711122,
+        "lr": 0.001,
+        "seconds": 126.28238169988617
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.865236756601295,
+        "val_loss": 1.8520547551848892,
+        "lr": 0.001,
+        "seconds": 124.86875630007125
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8371812880117195,
+        "val_loss": 1.8501142889132551,
+        "lr": 0.001,
+        "seconds": 127.95303380000405
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.818344014744846,
+        "val_loss": 1.833118504044104,
+        "lr": 0.001,
+        "seconds": 127.59417019993998
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.793167406648266,
+        "val_loss": 1.8275323808060076,
+        "lr": 0.001,
+        "seconds": 126.11257930006832
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.7774469539235682,
+        "val_loss": 1.83371868333302,
+        "lr": 0.001,
+        "seconds": 125.68458730005659
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.7595617155302228,
+        "val_loss": 1.8264956889675825,
+        "lr": 0.001,
+        "seconds": 126.5968881000299
+      }
+    ],
+    "examples": [
+      "this bird has wings that are black and has a long bill",
+      "this bird has wings that are grey and has a white belly",
+      "this bird has a black crown with a white throat and a long yellow bill",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has a brown crown a white throat and a brown bill",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a white crown and a long yellow bill",
+      "this bird has a white crown a white belly and a black back",
+      "this bird has a white crown a long bill and a white crown",
+      "this bird has wings that are grey and has a white belly"
+    ],
+    "seconds": 1396.2
+  },
+  "run:B": {
+    "spec": {
+      "encoder": "finetuned",
+      "vector": "f",
+      "mode": "par"
+    },
+    "val": {
+      "bleu1": 0.8803845862668725,
+      "bleu2": 0.7630753662568075,
+      "bleu3": 0.6453957742565243,
+      "bleu4": 0.5364069813024065,
+      "cider": 0.47193540966673375,
+      "species_top1": 0.12300000339746475,
+      "species_top5": 0.3050000071525574,
+      "species_top1_fullclf": 0.11900000274181366,
+      "fact_precision": 0.5704918032786885,
+      "claims_per_caption": 2.44,
+      "fact_precision_shuffled": 0.26885245901639343,
+      "grounding_gap": 0.3016393442622951,
+      "fact_precision_class": 0.5389344262295082,
+      "grounding_gap_class": 0.31024590163934423,
+      "distinct_captions": 320,
+      "distinct_words": 70,
+      "mean_length": 13.209,
+      "copied_from_train": 0.625,
+      "n_images": 1000,
+      "val_loss": 1.8151384526792043,
+      "val_loss_shuffled": 2.203375719922195,
+      "shuffle_gap": 0.3882372672429908,
+      "best_epoch": 12,
+      "epochs_run": 12
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.6495173078505525,
+        "val_loss": 2.1656494761670664,
+        "lr": 0.001,
+        "seconds": 119.23636159999296
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.146107677181698,
+        "val_loss": 2.0033809195891643,
+        "lr": 0.001,
+        "seconds": 126.7285966000054
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.0284177798369485,
+        "val_loss": 1.9390092386692672,
+        "lr": 0.001,
+        "seconds": 119.59885189984925
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9630613469525435,
+        "val_loss": 1.8995601650076528,
+        "lr": 0.001,
+        "seconds": 127.28627569996752
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.9110492821911635,
+        "val_loss": 1.8790957590554638,
+        "lr": 0.001,
+        "seconds": 126.15906400000677
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.8757077403983153,
+        "val_loss": 1.8722488669158153,
+        "lr": 0.001,
+        "seconds": 128.70374010014348
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.8442259454648842,
+        "val_loss": 1.836752739071923,
+        "lr": 0.001,
+        "seconds": 128.03848980017938
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8170102134014665,
+        "val_loss": 1.8402637768165702,
+        "lr": 0.001,
+        "seconds": 125.55201580002904
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.79860507476257,
+        "val_loss": 1.8212165213367297,
+        "lr": 0.001,
+        "seconds": 127.46996170002967
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.7723108520393738,
+        "val_loss": 1.8164830377523542,
+        "lr": 0.001,
+        "seconds": 126.58930959994905
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.7577364269986029,
+        "val_loss": 1.8215937482610722,
+        "lr": 0.001,
+        "seconds": 126.046405200148
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.7389067940083487,
+        "val_loss": 1.8151384526792043,
+        "lr": 0.001,
+        "seconds": 127.41711719986051
+      }
+    ],
+    "examples": [
+      "this bird has a black crown as well as a black bill",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a black crown as well as a yellow bill",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a long curved bill with a brown crown",
+      "this bird has a white crown brown primaries and a brown belly",
+      "this bird has a white crown a long orange bill and a white breast",
+      "this bird has wings that are black and has a white belly",
+      "this bird has a white crown and breast with a black superciliary and orange bill",
+      "this bird has wings that are grey and has a white belly"
+    ],
+    "seconds": 1531.7
+  },
+  "run:C": {
+    "spec": {
+      "encoder": "finetuned",
+      "vector": "f+p",
+      "mode": "par"
+    },
+    "val": {
+      "bleu1": 0.8747064616316282,
+      "bleu2": 0.7509967004364981,
+      "bleu3": 0.62625857507828,
+      "bleu4": 0.5103755071004921,
+      "cider": 0.4397882361694991,
+      "species_top1": 0.11500000208616257,
+      "species_top5": 0.3190000057220459,
+      "species_top1_fullclf": 0.11100000143051147,
+      "fact_precision": 0.5613556680950526,
+      "claims_per_caption": 2.567,
+      "fact_precision_shuffled": 0.2571094663030775,
+      "grounding_gap": 0.30424620179197504,
+      "fact_precision_class": 0.5301908843007401,
+      "grounding_gap_class": 0.3143747565251266,
+      "distinct_captions": 298,
+      "distinct_words": 69,
+      "mean_length": 13.201,
+      "copied_from_train": 0.589,
+      "n_images": 1000,
+      "val_loss": 1.8248219156097216,
+      "val_loss_shuffled": 2.204757285992632,
+      "shuffle_gap": 0.3799353703829105,
+      "best_epoch": 12,
+      "epochs_run": 12
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.6705514512348056,
+        "val_loss": 2.190477991220099,
+        "lr": 0.001,
+        "seconds": 126.27441129996441
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.1702115084575024,
+        "val_loss": 2.023585607273357,
+        "lr": 0.001,
+        "seconds": 127.14108510012738
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.052201388030196,
+        "val_loss": 1.9598091410639127,
+        "lr": 0.001,
+        "seconds": 125.72758170007728
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.9865873860239198,
+        "val_loss": 1.917026071600058,
+        "lr": 0.001,
+        "seconds": 127.15239110006951
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.933493683419992,
+        "val_loss": 1.8967163507036757,
+        "lr": 0.001,
+        "seconds": 127.17886330001056
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.898057680298208,
+        "val_loss": 1.88889742742527,
+        "lr": 0.001,
+        "seconds": 130.05524190003052
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.8672720478216103,
+        "val_loss": 1.8521900098424529,
+        "lr": 0.001,
+        "seconds": 133.15503360005096
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8400014887957514,
+        "val_loss": 1.8527492448024112,
+        "lr": 0.001,
+        "seconds": 131.22140049980953
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.8215361046649656,
+        "val_loss": 1.8357088188678448,
+        "lr": 0.001,
+        "seconds": 129.76837980002165
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.7979204884460454,
+        "val_loss": 1.829549562879583,
+        "lr": 0.001,
+        "seconds": 128.6443458001595
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.7803831678246465,
+        "val_loss": 1.8322475950445865,
+        "lr": 0.001,
+        "seconds": 130.10895620007068
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.7633390072311197,
+        "val_loss": 1.8248219156097216,
+        "lr": 0.001,
+        "seconds": 131.89404480019584
+      }
+    ],
+    "examples": [
+      "this bird has a black crown as well as a white belly",
+      "this bird has a brown crown as well as a white belly",
+      "this bird has a black crown a long bill and a white throat",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a white crown brown primaries and a brown belly",
+      "this bird has a white crown a long orange bill and a white throat",
+      "this bird has a white crown a black bill and a white breast",
+      "this bird has a white crown as well as a white belly",
+      "this bird has a white crown a white belly and a long orange bill"
+    ],
+    "seconds": 1571.5
+  },
+  "run:D": {
+    "spec": {
+      "encoder": "finetuned",
+      "vector": "f+p",
+      "mode": "init"
+    },
+    "val": {
+      "bleu1": 0.8761595897125819,
+      "bleu2": 0.7522666963415565,
+      "bleu3": 0.6264841676912516,
+      "bleu4": 0.5139011208154604,
+      "cider": 0.45293115633571046,
+      "species_top1": 0.0949999988079071,
+      "species_top5": 0.3070000112056732,
+      "species_top1_fullclf": 0.0949999988079071,
+      "fact_precision": 0.5715457154571546,
+      "claims_per_caption": 2.439,
+      "fact_precision_shuffled": 0.25830258302583026,
+      "grounding_gap": 0.31324313243132434,
+      "fact_precision_class": 0.5506355063550635,
+      "grounding_gap_class": 0.3382533825338253,
+      "distinct_captions": 271,
+      "distinct_words": 68,
+      "mean_length": 13.259,
+      "copied_from_train": 0.599,
+      "n_images": 1000,
+      "val_loss": 1.7959060362209343,
+      "val_loss_shuffled": 2.1663710032348664,
+      "shuffle_gap": 0.37046496701393217,
+      "best_epoch": 12,
+      "epochs_run": 12
+    },
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 2.6428297973809327,
+        "val_loss": 2.144003833784574,
+        "lr": 0.001,
+        "seconds": 102.92562390002422
+      },
+      {
+        "epoch": 2,
+        "train_loss": 2.127607320571014,
+        "val_loss": 1.986460310783127,
+        "lr": 0.001,
+        "seconds": 103.04463130002841
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.0113222301202733,
+        "val_loss": 1.9270812705023836,
+        "lr": 0.001,
+        "seconds": 101.67352319997735
+      },
+      {
+        "epoch": 4,
+        "train_loss": 1.947677909798465,
+        "val_loss": 1.885623903293944,
+        "lr": 0.001,
+        "seconds": 101.85328520019539
+      },
+      {
+        "epoch": 5,
+        "train_loss": 1.896952825182709,
+        "val_loss": 1.8622781802106567,
+        "lr": 0.001,
+        "seconds": 102.71306660003029
+      },
+      {
+        "epoch": 6,
+        "train_loss": 1.860617209133291,
+        "val_loss": 1.8584295367404071,
+        "lr": 0.001,
+        "seconds": 102.11056479997933
+      },
+      {
+        "epoch": 7,
+        "train_loss": 1.8300183210957461,
+        "val_loss": 1.822801594226042,
+        "lr": 0.001,
+        "seconds": 103.34166939998977
+      },
+      {
+        "epoch": 8,
+        "train_loss": 1.8031551499286504,
+        "val_loss": 1.8236793938029603,
+        "lr": 0.001,
+        "seconds": 101.610020800028
+      },
+      {
+        "epoch": 9,
+        "train_loss": 1.7819267291486294,
+        "val_loss": 1.8047909866570067,
+        "lr": 0.001,
+        "seconds": 102.11754450015724
+      },
+      {
+        "epoch": 10,
+        "train_loss": 1.7572893204183995,
+        "val_loss": 1.800426453427416,
+        "lr": 0.001,
+        "seconds": 101.68311979994178
+      },
+      {
+        "epoch": 11,
+        "train_loss": 1.7407328642491477,
+        "val_loss": 1.803946834879844,
+        "lr": 0.001,
+        "seconds": 101.96726219984703
+      },
+      {
+        "epoch": 12,
+        "train_loss": 1.7221355754000602,
+        "val_loss": 1.7959060362209343,
+        "lr": 0.001,
+        "seconds": 102.01385669992305
+      }
+    ],
+    "examples": [
+      "this bird has wings that are black and has a long bill",
+      "this bird is brown with white and has a long pointy beak",
+      "this bird has wings that are black and has a yellow bill",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a long curved bill a white crown and a white throat",
+      "this bird has a white crown as well as a black bill",
+      "this bird has a white crown a long bill and a white breast",
+      "this bird has a white crown a long bill and a black breast",
+      "this bird has a white crown a white breast and a long hooked bill",
+      "this bird has wings that are grey and has a white belly"
+    ],
+    "seconds": 1246.7
+  },
+  "selection": {
+    "run": "B",
+    "why": "species top-1 best 0.123; within 1 point: ['B', 'C']; highest CIDEr-D among them: B",
+    "lowest_val_loss_run": "D",
+    "decoding": "greedy",
+    "why_decoding": "species top-1 best 0.123; within 1 point: ['greedy']; highest CIDEr-D among them: greedy",
+    "beam_val": {
+      "bleu1": 0.918375854593887,
+      "bleu2": 0.8353713905387677,
+      "bleu3": 0.7528128440164602,
+      "bleu4": 0.6735183479033817,
+      "cider": 0.7755528268687272,
+      "species_top1": 0.09099999815225601,
+      "species_top5": 0.29100000858306885,
+      "species_top1_fullclf": 0.09300000220537186,
+      "fact_precision": 0.581808097615086,
+      "claims_per_caption": 1.803,
+      "fact_precision_shuffled": 0.3083749306711037,
+      "grounding_gap": 0.2734331669439823,
+      "fact_precision_class": 0.5679423183582918,
+      "grounding_gap_class": 0.3128119800332779,
+      "distinct_captions": 67,
+      "distinct_words": 38,
+      "mean_length": 11.994,
+      "copied_from_train": 0.999,
+      "n_images": 1000
+    },
+    "baselines_val": {
+      "constant": {
+        "bleu1": 0.8751666666665937,
+        "bleu2": 0.7700939926889796,
+        "bleu3": 0.6709891082555098,
+        "bleu4": 0.5721708195611859,
+        "cider": 0.39190532533647504,
+        "species_top1": 0.004999999888241291,
+        "species_top5": 0.02500000037252903,
+        "species_top1_fullclf": 0.004999999888241291,
+        "fact_precision": 0.317,
+        "claims_per_caption": 2.0,
+        "fact_precision_shuffled": 0.317,
+        "grounding_gap": 0.0,
+        "fact_precision_class": 0.2825,
+        "grounding_gap_class": 0.0,
+        "distinct_captions": 1,
+        "distinct_words": 11,
+        "mean_length": 12.0,
+        "copied_from_train": 1.0,
+        "n_images": 1000,
+        "caption": "this bird has wings that are brown and has a white belly"
+      },
+      "nearest neighbour": {
+        "bleu1": 0.8712052900510316,
+        "bleu2": 0.7142888931677244,
+        "bleu3": 0.5690948887854407,
+        "bleu4": 0.45289798988965146,
+        "cider": 0.5210140240728875,
+        "species_top1": 0.2150000035762787,
+        "species_top5": 0.39899998903274536,
+        "species_top1_fullclf": 0.3109999895095825,
+        "fact_precision": 0.5358455882352942,
+        "claims_per_caption": 2.176,
+        "fact_precision_shuffled": 0.25827205882352944,
+        "grounding_gap": 0.2775735294117647,
+        "fact_precision_class": 0.49080882352941174,
+        "grounding_gap_class": 0.30330882352941174,
+        "distinct_captions": 671,
+        "distinct_words": 205,
+        "mean_length": 13.308,
+        "copied_from_train": 1.0,
+        "n_images": 1000
+      },
+      "one human caption": {
+        "bleu1": 0.7400050767863472,
+        "bleu2": 0.5371412745920122,
+        "bleu3": 0.36859719224607873,
+        "bleu4": 0.24146147017631842,
+        "cider": 0.24796460598121967,
+        "species_top1": 0.2370000034570694,
+        "species_top5": 0.47600001096725464,
+        "species_top1_fullclf": 0.24699999392032623,
+        "fact_precision": 0.6452088452088452,
+        "claims_per_caption": 2.035,
+        "fact_precision_shuffled": 0.22653562653562653,
+        "grounding_gap": 0.4186732186732187,
+        "fact_precision_class": 0.47862407862407863,
+        "grounding_gap_class": 0.31105651105651105,
+        "distinct_captions": 1000,
+        "distinct_words": 691,
+        "mean_length": 15.758,
+        "copied_from_train": 0.021,
+        "n_images": 1000
+      }
+    },
+    "seconds": 17.2
+  },
+  "test": {
+    "results": {
+      "model (run B, greedy)": {
+        "bleu1": 0.87708403997181,
+        "bleu2": 0.7574260095043837,
+        "bleu3": 0.6378597551815756,
+        "bleu4": 0.5274677723354484,
+        "cider": 0.45288937958730746,
+        "species_top1": 0.1095961332321167,
+        "species_top5": 0.30997583270072937,
+        "species_top1_fullclf": 0.11011391133069992,
+        "fact_precision": 0.5782027584245699,
+        "claims_per_caption": 2.427683810838799,
+        "fact_precision_shuffled": 0.2712213848997583,
+        "grounding_gap": 0.30698137352481164,
+        "fact_precision_class": 0.5514005403099673,
+        "grounding_gap_class": 0.3185696004549979,
+        "distinct_captions": 850,
+        "distinct_words": 85,
+        "mean_length": 13.229892992751122,
+        "copied_from_train": 0.6221953745253711,
+        "n_images": 5794
+      },
+      "constant": {
+        "bleu1": 0.8743383960418698,
+        "bleu2": 0.7711675350978247,
+        "bleu3": 0.6732195040186953,
+        "bleu4": 0.5755919188477737,
+        "cider": 0.3997551798339387,
+        "species_top1": 0.005177770275622606,
+        "species_top5": 0.025716258212924004,
+        "species_top1_fullclf": 0.005177770275622606,
+        "fact_precision": 0.3213669313082499,
+        "claims_per_caption": 2.0,
+        "fact_precision_shuffled": 0.3213669313082499,
+        "grounding_gap": 0.0,
+        "fact_precision_class": 0.2829651363479462,
+        "grounding_gap_class": 0.0,
+        "distinct_captions": 1,
+        "distinct_words": 11,
+        "mean_length": 12.0,
+        "copied_from_train": 1.0,
+        "n_images": 5794,
+        "caption": "this bird has wings that are brown and has a white belly"
+      },
+      "nearest neighbour": {
+        "bleu1": 0.8708148798533077,
+        "bleu2": 0.7106953942271997,
+        "bleu3": 0.5612625342137044,
+        "bleu4": 0.44092063604251414,
+        "cider": 0.515862661390019,
+        "species_top1": 0.20124267041683197,
+        "species_top5": 0.40472903847694397,
+        "species_top1_fullclf": 0.31066620349884033,
+        "fact_precision": 0.5298634812286689,
+        "claims_per_caption": 2.225060407317915,
+        "fact_precision_shuffled": 0.25550729134346883,
+        "grounding_gap": 0.27435618988520005,
+        "fact_precision_class": 0.4902264970524356,
+        "grounding_gap_class": 0.29111076636673905,
+        "distinct_captions": 2039,
+        "distinct_words": 310,
+        "mean_length": 13.366758715913013,
+        "copied_from_train": 1.0,
+        "n_images": 5794
+      },
+      "one human caption": {
+        "bleu1": 0.7354197513767937,
+        "bleu2": 0.5277261057312351,
+        "bleu3": 0.35623692813015234,
+        "bleu4": 0.23166867877013947,
+        "cider": 0.22881622294252202,
+        "species_top1": 0.23904038965702057,
+        "species_top5": 0.47773557901382446,
+        "species_top1_fullclf": 0.2366240918636322,
+        "fact_precision": 0.624515816655907,
+        "claims_per_caption": 2.138764238867794,
+        "fact_precision_shuffled": 0.24790187217559717,
+        "grounding_gap": 0.3766139444803099,
+        "fact_precision_class": 0.5040348612007747,
+        "grounding_gap_class": 0.31068431245965134,
+        "distinct_captions": 5746,
+        "distinct_words": 1664,
+        "mean_length": 16.202450811183983,
+        "copied_from_train": 0.01794960303762513,
+        "n_images": 5794
+      }
+    },
+    "examples": [
+      "this bird has a white crown a long orange bill and a white breast",
+      "this bird has a brown crown a brown bill and a white throat",
+      "this bird has a brown crown a brown wing and a white throat",
+      "this bird has a black crown as well as a black bill",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has wings that are black and has a white belly",
+      "this bird has wings that are black and has a long bill",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has a white crown as well as a black bill",
+      "this bird has a white crown a brown wing and a white throat",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a long curved bill a white crown and a brown breast",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has a white belly and breast with a black crown and long hooked bill",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has a white belly and breast with a black wing and head",
+      "this bird has wings that are black and has a white belly",
+      "this bird has wings that are brown and has a long bill",
+      "this bird has a brown crown brown primaries and a brown belly",
+      "this bird has a long neck and a long beak"
+    ],
+    "most_frequent_generated": [
+      [
+        "this bird has wings that are brown and has a white belly",
+        533
+      ],
+      [
+        "this bird has a brown crown brown primaries and a brown belly",
+        279
+      ],
+      [
+        "this bird has a white belly and breast with a brown crown and white wingbars",
+        185
+      ],
+      [
+        "this bird has a brown crown as well as a white belly",
+        167
+      ],
+      [
+        "this bird has a white belly and breast with a black crown and white wingbars",
+        157
+      ]
+    ],
+    "seconds": 59.0
+  }
+}
